@@ -1,10 +1,10 @@
 import SwiftUI
 
 @main
-struct RankingsApp: App {
+struct RanksApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            NewContentView()
         }
     }
 }
