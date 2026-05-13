@@ -33,6 +33,7 @@
 		1A000018000000001000000 /* PlayerFlipView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000018000000000000000 /* Views/Components/PlayerFlipView.swift */; };
 		1A000019000000001000000 /* SkeletonViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000019000000000000000 /* Views/Components/SkeletonViews.swift */; };
 		1A00001A000000001000000 /* NavigationBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00001A000000000000000 /* Views/Components/NavigationBar.swift */; };
+		1A000034000000001000000 /* CapsCallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000034000000000000000 /* Views/Components/CapsCallView.swift */; };
 		1A00001B000000001000000 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1A00001B000000000000000 /* Assets.xcassets */; };
 		1A00001C000000001000000 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1A00001C000000000000000 /* Preview Content/Preview Assets.xcassets */; };
 /* End PBXBuildFile section */
@@ -64,6 +65,7 @@
 		1A000018000000000000000 /* Views/Components/PlayerFlipView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Components/PlayerFlipView.swift"; sourceTree = "<group>"; };
 		1A000019000000000000000 /* Views/Components/SkeletonViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Components/SkeletonViews.swift"; sourceTree = "<group>"; };
 		1A00001A000000000000000 /* Views/Components/NavigationBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Components/NavigationBar.swift"; sourceTree = "<group>"; };
+		1A000034000000000000000 /* Views/Components/CapsCallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Components/CapsCallView.swift"; sourceTree = "<group>"; };
 		1A00001B000000000000000 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		1A00001C000000000000000 /* Preview Content/Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Content/Preview Assets.xcassets"; sourceTree = "<group>"; };
 		1A00001D000000000000000 /* Ranks.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Ranks.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -191,6 +193,7 @@
 				1A000018000000000000000 /* Views/Components/PlayerFlipView.swift */,
 				1A000019000000000000000 /* Views/Components/SkeletonViews.swift */,
 				1A00001A000000000000000 /* Views/Components/NavigationBar.swift */,
+				1A000034000000000000000 /* Views/Components/CapsCallView.swift */,
 			);
 			path = Components;
 			sourceTree = "<group>";
@@ -291,6 +294,7 @@
 				1A000018000000001000000 /* PlayerFlipView.swift in Sources */,
 				1A000019000000001000000 /* SkeletonViews.swift in Sources */,
 				1A00001A000000001000000 /* NavigationBar.swift in Sources */,
+				1A000034000000001000000 /* CapsCallView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
